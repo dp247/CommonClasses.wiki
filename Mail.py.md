@@ -1,4 +1,4 @@
-Mail.py is a class for handling Outlook emails (.msg files). I originally made this class to parse a group of emails that contained either passwords (to open Excel files) or file hashes (to validate Excel files). In order to differentiate between the two types, I gave the class a variable for _category_. Each mail object stores the content in the variable _content_, which happens when the ```LoadContentFromMail()``` method is called
+Mail.py is a class for handling Outlook emails (.msg files). I originally made this class to parse a group of emails that contained either passwords (to open Excel files) or file hashes (to validate Excel files). In order to differentiate between the two types, I gave the class a variable for _category_. Each mail object stores the content in the variable _content_, which happens when the ```LoadContentFromMail()``` method is called.
 
 # Dependencies
 * Typing - used for the ```Any``` type
